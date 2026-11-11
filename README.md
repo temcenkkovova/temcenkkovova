@@ -37,7 +37,7 @@
     — Tower defense with upgrades, enemy waves and rule modifiers.
   </li>
     <li>
-    <a href="https://github.com/temcenkkovova/LawsOfCreation-2">
+    <a href="https://github.com/temcenkkovova/SelfMade">
       <b>2D Platformer</b>
     </a>
     A 2D puzzle platformer where death becomes part of the solution:
