@@ -13,8 +13,7 @@
 <h3>💼 Languages & Tools</h3>
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=unity,cs,git,github&theme=dark,blender,js,html,ae,figma,firebase,unity,unreal"
+<img src="https://skillicons.dev/icons?i=unity,cs,git,github,blender,js,html,ae,figma,firebase,unreal&theme=dark&perline=6"
     alt="Unity, C#, Git and GitHub"
   />
 </p>
