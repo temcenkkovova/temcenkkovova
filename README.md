@@ -14,7 +14,7 @@
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=unity,cs,git,github&theme=dark"
+    src="https://skillicons.dev/icons?i=unity,cs,git,github&theme=dark,blender,js,html,ae,figma,firebase,unity,unreal"
     alt="Unity, C#, Git and GitHub"
   />
 </p>
